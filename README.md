@@ -1,16 +1,26 @@
-# podkes_app
+# Podkes App
+Podkes is a Flutter-based podcast application that allows users to explore, play, and manage podcasts in a modern and clean interface.
 
-A new Flutter project.
 
-## Getting Started
+## Features
+- Discover Screen: Browse podcasts by category (All, Life, Comedy, Tech) with a trending section.
+- Now Playing Screen: Beautiful player UI with animated waveform bars and audio controls (Play/Pause, Skip).
+- Profile Screen: Change profile picture, and logout with confirmation dialog.
+- Drawer Navigation: Access app sections like Home and Settings.
+- Shimmer Loading Effect: Displays elegant loading placeholders before content appears.
+- Dark UI Theme: Consistent design using AppColors.
+- This structure ensures the project is scalable, reusable, and easy to maintain.
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Setup Instructions
+1. Install flutter
+2. git clone repository
+3. Make sure dependencies installed
+4. Run app: flutter run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+
+
+## Screen Recording
+https://drive.google.com/file/d/1RDYCGyxaV9LpkaOd5vrnckevM_hXRv_s/view?usp=share_link
